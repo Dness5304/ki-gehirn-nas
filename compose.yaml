@@ -1,0 +1,41 @@
+# Lokale KI für ein Notizen-Gehirn auf dem NAS.
+# Kein Anschluss nach außen, andere Container nutzen http://ollama:11434
+services:
+  ollama:
+    image: ollama/ollama:latest
+    restart: unless-stopped
+    mem_limit: 10g
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    devices:
+      - /dev/dri:/dev/dri
+    group_add:
+      - "44"   # video, bei dir prüfen
+      - "105"  # render, bei dir prüfen
+    environment:
+      OLLAMA_VULKAN: "1"
+      OLLAMA_IGPU_ENABLE: "1"
+      OLLAMA_NO_CLOUD: "1"
+      OLLAMA_FLASH_ATTENTION: "1"
+      OLLAMA_KV_CACHE_TYPE: "q8_0"
+      OLLAMA_KEEP_ALIVE: "30m"
+      OLLAMA_MAX_LOADED_MODELS: "2"
+      OLLAMA_CONTEXT_LENGTH: "8192"
+    volumes:
+      - ./ollama:/root/.ollama
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+
+  # Lädt die Modelle einmal und beendet sich dann
+  modelle-laden:
+    image: ollama/ollama:latest
+    restart: "no"
+    depends_on:
+      ollama:
+        condition: service_healthy
+    environment:
+      OLLAMA_HOST: "http://ollama:11434"
+    entrypoint: ["/bin/sh", "-ec", "ollama pull bge-m3:latest; ollama pull qwen2.5:3b; ollama pull qwen2.5:7b"]
