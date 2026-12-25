@@ -38,4 +38,4 @@ services:
         condition: service_healthy
     environment:
       OLLAMA_HOST: "http://ollama:11434"
-    entrypoint: ["/bin/sh", "-ec", "ollama pull bge-m3:latest; ollama pull qwen2.5:3b; ollama pull qwen2.5:7b"]
+    entrypoint: ["/bin/sh", "-ec", "ollama pull bge-m3:latest; ollama pull gemma3:4b; ollama pull qwen2.5:3b"]

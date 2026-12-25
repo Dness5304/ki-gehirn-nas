@@ -11,7 +11,8 @@ Stand: 24.12.2026, in Arbeit. Hier liegt der Grundaufbau zum Nachbauen, ohne mei
 | Obsidian | Notizen als einfache Textdateien, untereinander verlinkt |
 | Ollama | lokale KI-Modelle auf dem NAS |
 | bge-m3 | macht Notizen nach Bedeutung auffindbar |
-| qwen2.5 | beantwortet Fragen und vergleicht Notizen |
+| gemma3:4b | beantwortet Fragen und vergleicht nachts Notizen |
+| qwen2.5:3b | schreibt Entwürfe für neue Notizen |
 | markdown-vault-mcp | Suche über alle Notizen, nur mit Leserecht |
 
 ## Was es heute macht
@@ -37,6 +38,14 @@ Stand: 24.12.2026, in Arbeit. Hier liegt der Grundaufbau zum Nachbauen, ohne mei
 Die Datei nutzt die eingebaute Grafik des Prozessors über Vulkan. Ohne passende Grafik lässt du `devices`, `group_add` und die beiden Zeilen `OLLAMA_VULKAN` und `OLLAMA_IGPU_ENABLE` weg. Dann rechnet der Prozessor allein und braucht länger.
 
 Ollama hat keine Anmeldung. Deshalb gibt die Datei keinen Anschluss nach außen frei. Andere Container erreichen es über das gemeinsame Docker-Netz.
+
+## Anleitungen
+
+- [Nachtpflege und Widerspruchs-Check](anleitungen/nachtpflege.md)
+- [System-Wächter](anleitungen/system-waechter.md)
+- [Sicherung auf USB mit Rückspieltest](anleitungen/usb-sicherung.md)
+- [Mail-Sortierer](anleitungen/mail-sortierer.md)
+- [Rezepte mit Mealie](anleitungen/mealie.md)
 
 ## Wo es hin soll
 
