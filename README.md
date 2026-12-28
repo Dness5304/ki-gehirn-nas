@@ -8,6 +8,11 @@ Alle meine Projekte auf einen Blick: [PROJEKTE.md](PROJEKTE.md)
 
 Wie das Gehirn aussieht, kannst du in der [3D-Demo](https://dness5304.github.io/gehirn-3d-demo/) ausprobieren. Dort sind alle Notizen erfunden.
 
+## Übersicht
+
+Die ausführliche System-Übersicht liegt als [SYSTEM_UEBERSICHT.md](SYSTEM_UEBERSICHT.md) und als [SYSTEM_UEBERSICHT.pdf](SYSTEM_UEBERSICHT.pdf) vor.
+Die Projektliste steht in [PROJEKTE.md](PROJEKTE.md).
+
 ## Wie es aufgebaut ist
 
 | Baustein | Aufgabe |
