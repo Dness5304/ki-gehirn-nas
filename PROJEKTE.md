@@ -49,6 +49,7 @@ Mein Zuhause mit Home Assistant und einem eigenen KI-Gehirn auf dem NAS. Stand: 
 ## In Bearbeitung
 
 - [Urlaubsschalter](https://github.com/Dness5304/home-assistant-automationen/blob/main/anleitungen/urlaubsschalter.md): schaltet im Moment auch Dinge ab, die an bleiben sollen, und bleibt deshalb aus, bis er korrigiert ist
+- Gesichtserkennung an der Videoklingel (Reolink + Frigate + Home Assistant + Alexa): Grundaufbau läuft schon (Trainingsfotos aus Immich mit Frigate verknüpft, Home Assistant und Alexa nennen erkannte Personen wie „Max Mustermann steht vor der Tür“), Feinschliff und eine geplante Postboten-/Paketdienst-Erkennung über ein lokales Bildmodell kommen nach dem Urlaub – die Anleitung zum Nachbauen auf GitHub ist dafür noch nicht vollständig
 - [Fahrtenbuch](https://github.com/Dness5304/home-assistant-automationen/blob/main/anleitungen/fahrtenbuch.md)
 - Foto-Sortierer: weitere Stufen nach der ersten
 - DNS mit Werbefilter
