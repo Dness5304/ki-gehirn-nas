@@ -7,7 +7,7 @@ Mealie läuft als Container auf dem NAS und ist nur im Heimnetz erreichbar. Home
 ```yaml
 services:
   mealie:
-    image: ghcr.io/mealie-recipes/mealie:v3.32.0
+    image: ghcr.io/mealie-recipes/mealie:v3.33.0
     restart: unless-stopped
     ports:
       - "9925:9000"
