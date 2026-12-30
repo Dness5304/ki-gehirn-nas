@@ -2,7 +2,7 @@
 
 Mein KI-Gehirn ist eine Sammlung von Notizen in Obsidian. Eine lokale KI durchsucht sie, beantwortet Fragen daraus und prüft sie nachts. Alles läuft in Docker auf meinem NAS, die Notizen verlassen den Server nicht.
 
-Stand: 29.12.2026, in Arbeit. Hier liegt der Grundaufbau zum Nachbauen, ohne meine Notizen und ohne meine eigenen Programme.
+Stand: 30.12.2026, in Arbeit. Hier liegt der Grundaufbau zum Nachbauen, ohne meine Notizen und ohne meine eigenen Programme.
 
 Alle meine Projekte auf einen Blick: [PROJEKTE.md](PROJEKTE.md)
 
@@ -20,7 +20,7 @@ Die Projektliste steht in [PROJEKTE.md](PROJEKTE.md).
 | Obsidian | Notizen als einfache Textdateien, untereinander verlinkt |
 | Ollama | lokale KI-Modelle auf dem NAS |
 | bge-m3 | macht Notizen nach Bedeutung auffindbar |
-| gemma3:4b | beantwortet Fragen im Chat und vergleicht nachts Notizen |
+| gemma4:e4b | beantwortet Fragen im Chat und vergleicht nachts Notizen (seit 29.12.2026, vorher gemma3:4b) |
 | qwen2.5:3b | schreibt Entwürfe für neue Notizen |
 | Whisper | schreibt gesprochene Fragen als Text mit |
 | markdown-vault-mcp | Suche über alle Notizen, nur mit Leserecht |

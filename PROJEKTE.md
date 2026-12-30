@@ -1,6 +1,6 @@
 # Alle Projekte auf einen Blick
 
-Mein Zuhause mit Home Assistant und einem eigenen KI-Gehirn auf dem NAS. Stand: 29.12.2026.
+Mein Zuhause mit Home Assistant und einem eigenen KI-Gehirn auf dem NAS. Stand: 30.12.2026.
 
 **Ausführliche A-bis-Z-Übersicht (mit Erklärung, wofür und warum jeder Baustein gebaut wurde):**
 - [SYSTEM_UEBERSICHT.pdf](https://github.com/Dness5304/ki-gehirn-nas/blob/main/SYSTEM_UEBERSICHT.pdf) (zum Lesen oder Herunterladen)
@@ -29,6 +29,7 @@ Mein Zuhause mit Home Assistant und einem eigenen KI-Gehirn auf dem NAS. Stand: 
 - Privat-Tresor im Chat, mit AES-256 verschlüsselt und per PIN geschützt
 - Selbstwachsende 3D-Ansicht mit 10 festen Haupt-Galaxien, Unternetzen, farbigen Querverbindungs-Synapsen, Live-Signalen aus Home Assistant und automatischen Galaxie-Vorschlägen ab 5 ähnlichen Notizen (erst nach Freigabe)
 - Hintergrunddienste: Bibliothekar (Register/Katalog bei Änderungen), Nachtpflege (03:20), Widerspruchs- & Intelligenz-Check (03:35), monatliche Ordnung, wöchentliche Verbesserungsvorschläge und lokales Technik-Git für neutrale Technikdateien
+- Kurzer System-Steckbrief: wird jede Nacht automatisch gebaut und beim KI-Start immer mitgeliefert, damit die KIs in langen Chats nichts vergessen (seit 29.12.2026)
 
 **Desktop-Eingangsordner & Dokumenten-Helfer (lokal per Syncthing)**
 - **Scans KI:** automatische lokale Texterkennung (OCR), Einordnung nach Schlüsselwörtern und Ablage nach festem Namensschema; unklare Fälle melden sich am PC per Fenster „Scan prüfen“
@@ -58,6 +59,7 @@ Mein Zuhause mit Home Assistant und einem eigenen KI-Gehirn auf dem NAS. Stand: 
 - Fernseher über das Netzwerk wecken
 - Lichtstreifen, Drucker, Receiver und weitere Geräte
 - Android Auto
+- Meldung beim Wegfahren nennt die Geräte, die noch an sind, und schaltet per Knopf nur diese aus (seit 29.12.2026)
 
 ## In Bearbeitung
 
@@ -71,7 +73,6 @@ Mein Zuhause mit Home Assistant und einem eigenen KI-Gehirn auf dem NAS. Stand: 
 - Fire TV von unnötigen Apps befreien
 - Recherche, die sich selbst weiterführt
 - Haus-Bereich im 3D-Gehirn
-- Kompakter System-Steckbrief direkt beim KI-Start, damit KIs in langen Chats nichts vergessen
 
 ## Geplant
 

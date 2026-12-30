@@ -1,6 +1,6 @@
 # Vollständige System-Übersicht (A bis Z)
 
-**Stand: 29.12.2026** (lebende Übersicht, wird laufend ergänzt).  
+**Stand: 30.12.2026** (lebende Übersicht, wird laufend ergänzt).  
 *(Hinweis: Alle Angaben sind anonymisiert. Persönliche Namen, Adressen, Zugangsdaten, interne Adressen und Kontodaten sind bewusst entfernt.)*
 
 ---
@@ -31,7 +31,7 @@ Das Gehirn besteht aus normalen Obsidian-Markdown-Dateien, aufgeteilt in feste B
 
 | Baustein | Wofür / Warum gebaut | Status |
 |---|---|---|
-| **Pflicht-Startprotokoll (`gehirn-ki-start`)** | Liefert jeder KI beim Start automatisch das Grundgesetz und alle neuen Einträge aus dem Gehirn-Log seit der letzten Lesemarke (`fetch` / `ack`), damit mehrere KIs auf demselben Stand bleiben. | Läuft |
+| **Pflicht-Startprotokoll (`gehirn-ki-start`)** | Liefert jeder KI beim Start automatisch das Grundgesetz und alle neuen Einträge aus dem Gehirn-Log seit der letzten Lesemarke (`fetch` / `ack`), damit mehrere KIs auf demselben Stand bleiben. Seit 29.12.2026 liefert es zusätzlich einen kurzen System-Steckbrief mit, eine Zeile pro Baustein mit Stand, Zweck und Grund. | Läuft |
 | **Grundgesetz & 3-Stufen-Ampel** | Klare Grenzen für alle KIs: **Grün** (lesen, prüfen, vorschlagen), **Gelb** (Wissen pflegen und kleine sichere Korrekturen mit kurzer Rückmeldung), **Rot** (nur mit ausdrücklichem Ja im Einzelfall: Nachrichten, Käufe, Löschen, Sicherheit/Router, Schlösser/Alarm, neue Konten, Bots, Plugins oder Installationen). | Läuft |
 | **Schutz vor alten oder falschen Angaben** | Jede neue Information braucht Quelle und Datum. Es gilt eine 6-Monats-Prüffrist. Überholte Stände werden nicht heimlich gelöscht, sondern mit Datum als `[Überholt]` markiert (Verlauf von Anfang bis heute bleibt sichtbar). Gelesen wird immer nur die gültige Live-Fassung, nie Archiv oder Kopien. | Läuft |
 | **Verlauf, Lektionen & Aufgaben** | Eigene Bereiche halten fest, wann etwas gebaut wurde, welche Fehler auftraten, wie sie gelöst wurden und welche Ideen noch offen sind. | Läuft |
@@ -60,7 +60,7 @@ Die 3D-Ansicht stellt das gesamte Wissensarchiv im Browser als dreidimensionales
 | Baustein | Wofür / Warum gebaut | Status |
 |---|---|---|
 | **Gehirn-Chat (4 Bereiche)** | Chat-Fenster direkt in der 3D-Ansicht mit getrennten Bereichen: **Gehirn** (eigene Notizen), **Recht** (eigener Rechtsordner plus bei Bedarf `gesetze-im-internet.de`), **Pflege** (eigener Pflegeordner) und **Privat** (nur bei entsperrtem Tresor). | Läuft |
-| **Lokale Modelle (Ollama)** | Beantwortet Fragen komplett lokal auf dem NAS (aktuell u. a. `gemma3:4b`; für Bildaufgaben liegt `qwen2.5vl:7b` bereit). | Läuft |
+| **Lokale Modelle (Ollama)** | Beantwortet Fragen komplett lokal auf dem NAS (aktuell u. a. `gemma4:e4b` für Chat und Prüfungen, `qwen2.5:7b` für den Mail-Sortierer; für Bildaufgaben liegt `qwen2.5vl:7b` bereit). | Läuft |
 | **Sprache rein & raus (Whisper + Browser)** | Fragen per Mikrofon werden lokal über Whisper zu Text verarbeitet; Antworten liest der Browser auf Wunsch direkt vor. | Läuft |
 | **Semantische Suche (`markdown-vault-mcp`)** | Findet Notizen nicht nur nach exakten Wörtern, sondern nach Bedeutung. | Läuft |
 | **Recherche-Dienst (`recherche-worker`)** | Darf bei Bedarf gezielt in einer festen Liste öffentlicher Quellen nachschlagen (z. B. offizielle Dokumentationen von Home Assistant, Ollama, Immich, Docker sowie Wikipedia). Andere Seiten sind gesperrt. Nächtliche Funde landen nur als `[Nicht geprüft]`-Entwurf. | Läuft (Ausbau in Arbeit) |
@@ -123,7 +123,7 @@ Auf dem PC gibt es vier synchronisierte Eingangsordner (per Syncthing mit dem NA
 | **Strommessung Waschmaschine & Trockner (LocalThings)** | Lokale Strommessung ohne Hersteller-Cloud nach dem Ende der alten Cloud-Anbindung. | Läuft (Steuerung im Dashboard geplant) |
 | **Kaffeemaschine (Siemens IQ9)** | Startet automatisch passend zum ersten Termin im Kalender (mit Zeitgrenze, damit sie abends nicht ungewollt anläuft). | Läuft |
 | **Wohnzimmer, Licht & Geräte** | Samsung-TV lokal über Netzwerk wecken, Receiver, Wohnzimmer-Lichtstreifen (starten 15 Min. vor Sonnenuntergang und dimmen sanft hoch), Dyson-Luftreiniger lokal ohne Cloud, Drucker. | Läuft |
-| **Lokale Sprachsteuerung & Android Auto** | Grundfunktionen lokal per Sprache sowie Anbindung von Home Assistant an Android Auto. | Läuft |
+| **Lokale Sprachsteuerung & Android Auto** | Grundfunktionen lokal per Sprache sowie Anbindung von Home Assistant an Android Auto. Seit 29.12.2026 nennt die Meldung beim Wegfahren die Geräte, die noch an sind, und schaltet per Knopf nur diese aus. | Läuft |
 | **Automationen- & HA-Sicherung** | Tägliche HA-Sicherung um 04:00 Uhr (3 Stände); nächtliche Updates laufen nur, wenn ein frisches Backup da ist. | Läuft |
 | **Lokales Fahrtenbuch** | Zeichnet Fahrten lokal in Home Assistant auf, ohne sie in eine Cloud zu schreiben. | In Bearbeitung (Praxistest & Timer offen) |
 | **Urlaubsschalter** | Soll bei Abwesenheit gezielt Verbraucher abschalten; schaltet aktuell noch Dinge ab, die an bleiben sollen, und bleibt bis zur Korrektur aus. | In Bearbeitung |
@@ -135,7 +135,7 @@ Auf dem PC gibt es vier synchronisierte Eingangsordner (per Syncthing mit dem NA
 
 - **Cloud-KIs noch nötig:** Beim Bauen neuer Funktionen und bei kniffligen Fragen kommen die kleinen lokalen Modelle noch nicht an große Cloud-KIs heran.
 - **Tempo im lokalen Chat:** Ohne eigene Grafikkarte läuft alles auf Prozessor und eingebauter Grafik. Antworten dauern manchmal spürbar.
-- **KI-Vergesslichkeit trotz Regeln:** Selbst mit Pflicht-Regeln antworten Cloud-KIs in langen Gesprächen noch zu oft aus ihrem Kurzzeitgedächtnis statt zuerst live ins Gehirn zu schauen. Daran arbeite ich als Nächstes (kompakter System-Steckbrief direkt beim KI-Start).
+- **KI-Vergesslichkeit trotz Regeln:** Selbst mit Pflicht-Regeln antworten Cloud-KIs in langen Gesprächen noch zu oft aus ihrem Kurzzeitgedächtnis statt zuerst live ins Gehirn zu schauen. Seit 29.12.2026 bekommt deshalb jede KI beim Start einen kurzen System-Steckbrief mitgeliefert. Ob das reicht, beobachte ich noch.
 - **Nachbau-Anleitungen auf GitHub:** Noch nicht alle Bausteine (z. B. die Klingel-Gesichtserkennung) haben schon eine fertige Schritt-für-Schritt-Anleitung.
 
 ---
@@ -148,7 +148,7 @@ Auf dem PC gibt es vier synchronisierte Eingangsordner (per Syncthing mit dem NA
 - **Zweite Foto-Sicherung außer Haus:** Zusätzliches Offsite-Backup für die Fotosammlung.
 - **Festplatten-Tausch & Hardware-Ausbau:** Größere Platten je nach Preisentwicklung; später Prüfung, ob eine kleine Grafikkarte (PCIe) oder mehr RAM mehr für lokale Modelle bringt.
 - **Weitere Smart-Home-Bausteine:** DNS mit Werbefilter, Fire TV von unnötigen Apps befreien, Waschmaschine im Dashboard, eigenes Sprachgerät, Karte für Standortverlauf, Wandtablet für Home Assistant.
-- **Verbesserte Gehirn-Pflege:** Automatische Wiedervorlage bei Fristen, Fehler-Zähler (ab dem 3. gleichen Fehler Regel-Vorschlag) und kompakter System-Steckbrief direkt beim Start jeder KI.
+- **Verbesserte Gehirn-Pflege:** Automatische Wiedervorlage bei Fristen, Fehler-Zähler (ab dem 3. gleichen Fehler Regel-Vorschlag).
 
 ---
 
